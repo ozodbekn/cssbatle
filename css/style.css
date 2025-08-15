@@ -1,0 +1,302 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+section {
+  width: 100%;
+  height: 100vh;
+  background: #293462;
+  border: 2px solid red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main {
+  width: 300px;
+  height: 500px;
+  border: 1px solid white;
+}
+.blue {
+  background: #6592cf;
+}
+
+/* ==================================================== */
+
+.container {
+  width: 400px;
+  height: 300px;
+  background: #6592cf;
+  display: flex;
+  justify-content: space-around;
+  position: absolute;
+}
+
+.circle {
+  width: 30%;
+  height: 40%;
+  background: #6592cf;
+  border-radius: 50%;
+  border: 20px solid #060f55;
+}
+
+.circle.second {
+  margin-top: 45%;
+}
+
+.mask {
+  width: 400px;
+  height: 200px;
+  background-color: #6592cf;
+  z-index: 1;
+}
+
+/* ============================================== */
+.mountain__wrapper {
+  width: 350px;
+  height: 350px;
+  background-color: #fff1c1;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+}
+
+.mountain {
+  transition: 1s all;
+  position: absolute;
+  bottom: -100%;
+  right: 0;
+  width: 60%;
+  height: 60%;
+  rotate: 40deg;
+  background-color: #fe5f55;
+}
+
+.mountain.second {
+  left: 0;
+}
+.mountain__wrapper:hover .mountain.second {
+  bottom: -40%;
+}
+
+.mountain__wrapper:hover .mountain {
+  bottom: -10%;
+}
+/* ============================================ */
+.rectangle {
+  width: 350px;
+  height: 200px;
+  background: #243d83;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rectangle__inner {
+  box-sizing: content-box;
+  width: 50px;
+  height: 50px;
+  background: #eeb850;
+  border: 70px solid #243d83;
+  outline: 50px solid #6592cf;
+  border-radius: 50%;
+}
+/* ========================================= */
+.nature {
+  background: #191919;
+}
+.wrapper {
+  width: 250px;
+  height: 400px;
+  background: #f2ad43;
+  border-radius: 200px 200px 90px 90px;
+  overflow: hidden;
+}
+.trees {
+  width: 400px;
+  height: 200px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  transform: translate(-20%, 100%);
+}
+.tree {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: #824b20;
+  transform: translate(-10%, 40%);
+  z-index: 2;
+}
+.inner__tree {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: #e08027;
+  transform: translate(10%, 40%);
+  z-index: 1;
+}
+.sun {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #fff58f;
+  transform: translate(-10%);
+  position: absolute;
+}
+
+/* ========================================= */
+
+/* =========================================== */
+.shape {
+  background: #f3ac3c;
+}
+.square {
+  width: 400px;
+  height: 400px;
+  background: #19403e;
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.inner_square {
+  width: 50%;
+  height: 50%;
+  background: #998235;
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column-reverse;
+}
+
+.inner_square div {
+  width: 50%;
+  height: 50%;
+  background: #f3ac3c;
+}
+
+/* ====================================== */
+.head {
+  width: 400px;
+  height: 400px;
+  border-radius: 50% 50% 25% 25%;
+  background: #f35b51;
+  overflow: hidden;
+  justify-items: center;
+  align-items: center;
+}
+
+.hair {
+  width: 400px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translateY(-50%);
+}
+
+.hair div {
+  width: 50%;
+  height: 100%;
+  border-radius: 50%;
+  background: #f7e9bb;
+}
+.eyes {
+  width: 100%;
+  height: 25%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  transform: translateY(-50%);
+}
+
+.eyes div {
+  width: 25%;
+  height: 100%;
+  border-radius: 50%;
+  background: #f7e9bb;
+}
+
+.mouth {
+  height: 10%;
+  width: 25%;
+  border-radius: 30px;
+  transform: translateY(50%);
+  background: #f7e9bb;
+}
+
+/* =================================== */
+.gate {
+  width: 280px;
+  height: 400px;
+  background: dodgerblue;
+  border-radius: 200px 200px 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 10px;
+}
+.stair {
+  width: 80%;
+  height: 60px;
+  background: #293462;
+}
+
+.stair:nth-child(1) {
+  width: 20%;
+}
+.stair:nth-child(2) {
+  width: 40%;
+}
+.stair:nth-child(3) {
+  width: 60%;
+}
+/* =============================================== */
+.rect {
+  width: 400px;
+  height: 400px;
+  background: dodgerblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rect__inner {
+  width: 55%;
+  height: 55%;
+  background: #293462;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(20deg);
+}
+.rect__inner div {
+  width: 55%;
+  height: 55%;
+  background: dodgerblue;
+  transform: rotate(20deg);
+}
+/* ============================================ */
+
+.ice {
+  width: 250px;
+  height: 400px;
+  background: #fff1c1;
+  border-radius: 200px 200px 90px 90px;
+}
+.stick {
+  width: 60px;
+  height: 110px;
+  background: coral;
+  margin: 0 auto;
+  border-radius: 0 0 30px 30px;
+}
+.shadow {
+  width: 100%;
+  height: 20px;
+  background: rgb(152, 71, 41);
+}
